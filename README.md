@@ -81,9 +81,9 @@ If you don't want Samsung Cloud at all, turn off Samsung account sign-in and tur
 ## Patches
 
 <!-- PATCHES_START -->
-> **[v1.3.1](https://github.com/jibon-k/notes-morphe-patches/releases/tag/v1.3.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;15 patches total
+> **[v1.4.0](https://github.com/jibon-k/notes-morphe-patches/releases/tag/v1.4.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;16 patches total
 <details open>
-<summary>📦 Samsung Notes&nbsp;&nbsp;•&nbsp;&nbsp;15 patches</summary>
+<summary>📦 Samsung Notes&nbsp;&nbsp;•&nbsp;&nbsp;16 patches</summary>
 <br>
 
 **🎯 Supported versions:**
@@ -101,6 +101,7 @@ If you don't want Samsung Cloud at all, turn off Samsung account sign-in and tur
 | [Hide Samsung account features](#hide-samsung-account-features) | Hides Samsung Cloud sync, sign-in, sharing, Galaxy AI and note locking. |  |
 | [Hide camera](#hide-camera) | Removes Insert > Camera from the editor. |  |
 | [Manifest compatibility](#manifest-compatibility) | Makes One UI-only libraries optional (otherwise the install fails), gives foreground services a type (Android 14+ crashes without one) and drops multiArch. |  |
+| [Note fonts](#note-fonts) | Adds a Font button to the text toolbar: system fonts for note text, and your own .ttf/.otf fonts imported into the app. |  |
 | [Pen button actions](#pen-button-actions) | Lets the pen's two buttons run actions (pen, eraser, undo, colour picker, page up/down...) with single, double and long press. Set up in Settings > Pen button actions. Works with pens whose buttons send key presses (the Redmi Smart Pen sends Page Up / Page Down). | • Upper button key code<br>• Lower button key code<br>• Pen device name |
 | [Samsung account sign-in](#samsung-account-sign-in) | Signs in to your Samsung account on Samsung's web page to sync with Samsung Cloud, also on Samsung phones, where the Samsung Account app doesn't serve a patched Notes. |  |
 | [Samsung framework compatibility](#samsung-framework-compatibility) | Adds stand-ins for One UI framework classes and redirects calls to One UI-only methods and fields, so the app runs on non-Samsung Android. |  |
