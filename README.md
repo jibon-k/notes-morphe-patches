@@ -10,6 +10,7 @@ Add them to Morphe: https://morphe.software/add-source?github=jibon-k/notes-morp
 - An active pen works like an S Pen, and fingers can draw and scroll.
 - The pen's buttons run actions such as undo, eraser, pen colour or page scroll on single, double and long press. Learn buttons in Settings records any pen's two buttons.
 - Import PDF, Insert PDF and audio files, Import notes and Save as file use the system file picker (and the file managers it lists) instead of Samsung My Files.
+- Note text can use any system font or your own imported .ttf/.otf fonts (Font button in the text toolbar).
 - Notes back up to a folder you choose and can be imported back.
 - Notes sync between devices through a shared folder (experimental).
 - Notes sync with Samsung Cloud after signing in to a Samsung account on Samsung's web page.
@@ -57,6 +58,17 @@ Backup to folder adds a Local backup row at the bottom of the side menu. Back up
 Folder sync is on by default. It uses a second folder that every device shares. Each device writes its list of notes and every changed note into that folder, then brings in the other devices' new notes, edits and deletions. It runs when you tap Sync now and each time the app opens. When the same note was edited on two devices, both versions are kept and one shows up as a copy.
 
 The app doesn't move the folder between devices itself. Use [Syncthing](https://syncthing.net) to keep the sync folder the same on your phone, tablet and PC, and every device with these patches can sync its notes through it.
+
+## Note fonts
+
+Note fonts adds a **Font** button to the text toolbar, after the font size. Select text (or place the cursor before typing) and pick a font. Each font in the list is shown in its own style. **Default** returns the text to the normal font.
+
+**Import font…** opens the system file picker: choose a `.ttf` or `.otf` file. Notes copies it into its own storage, so it's only used inside Notes and not installed on the device, then lists it under its file name. Long-press an imported font in the list to remove it.
+
+Things to know:
+
+- A note keeps the font's name, not the font. On another device the text shows in that font only if the device has it: system fonts are on most Android phones, an imported font has to be imported there too. Otherwise the text shows in the default font.
+- If text set to an imported font still shows in the default font right after importing (for example a note synced from another device), close and reopen Notes.
 
 ## Samsung Cloud sync
 
